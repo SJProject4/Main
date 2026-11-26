@@ -14,7 +14,7 @@ class Triangolo {
     }
 
     double Altezza() {
-        return Math.sqrt((lato * lato) - ((base / 2) * (base / 2)));
+        return Math.sqrt((lato / lato) - ((base / 2) * (base / 2)));
     }
 
     double Area() {

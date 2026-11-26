@@ -29,4 +29,3 @@ class StartTriangolo {
 
         System.out.println("Il triangolo minore e': " + minore.nome);
     }
-}
